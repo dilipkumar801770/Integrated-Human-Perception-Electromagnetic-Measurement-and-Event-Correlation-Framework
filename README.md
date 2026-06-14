@@ -1,0 +1,2 @@
+# Integrated-Human-Perception-Electromagnetic-Measurement-and-Event-Correlation-Framework
+Integrated multi-sensor system combining human observations, RF spectrum analysis, EMF measurements, environmental monitoring, data logging, event correlation, and evidence preservation. Designed to detect, record, analyze, and investigate unusual electromagnetic environmental events using objective measurements.
